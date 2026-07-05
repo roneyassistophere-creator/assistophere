@@ -8,8 +8,8 @@ import siteConfig from '@/config/site'
 // between light mode (black square / white icon) and dark mode (white square / black icon).
 const LogoMark = () => (
   <svg
-    width="28"
-    height="28"
+    width="32"
+    height="32"
     viewBox="0 0 1000 1000"
     xmlns="http://www.w3.org/2000/svg"
     aria-hidden="true"
@@ -54,7 +54,7 @@ export const Logo = ({ className, loading, priority }: Props) => {
 
   return (
     <span
-      className={clsx('flex items-center gap-2.5 select-none', className)}
+      className={clsx('flex items-center gap-3 select-none', className)}
       aria-label={name}
     >
       <LogoMark />
